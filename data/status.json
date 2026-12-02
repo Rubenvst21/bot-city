@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:53:55Z",
+  "updated": "2026-12-02T02:54:03Z",
   "bots": {
     "shorts": {
       "name": "Shorts Studio",
@@ -240,21 +240,26 @@
       "emoji": "🔭",
       "color": "#4bb7ff",
       "description": "Finds evidence-backed standout short-form videos using public YouTube data; produces research only, never purchases, generates or publishes videos.",
-      "state": "running",
-      "last_run": "2026-11-30T19:26:27Z",
-      "runs": 23,
-      "run_url": "https://github.com/Rubenvst21/Bots/actions/runs/46495081146",
+      "state": "ok",
+      "last_run": "2026-12-02T02:54:03Z",
+      "runs": 24,
+      "run_url": "https://github.com/Rubenvst21/Bots/actions/runs/46798412276",
       "totals": {
-        "Research scans": 23,
+        "Research scans": 24,
         "Candidates checked": 27,
         "Baseline channels": 12,
         "Best public example": "How Did a Steam Bicycle Become a Modern Motorcycle? (3D Animation",
-        "Best example views": 1680477,
+        "Best example views": 1712453,
         "Shorts identity verified": "No - duration filter only",
         "Private analytics": "Unavailable"
       },
       "headline": "Video Scout: 27 public candidates; 5 top-five examples have usable channel baselines; research only, no upload",
       "history": [
+        {
+          "time": "2026-12-02T02:54:03Z",
+          "state": "ok",
+          "headline": "Video Scout: 27 public candidates; 5 top-five examples have usable channel baselines; research only, no upload"
+        },
         {
           "time": "2026-11-30T19:26:27Z",
           "state": "ok",
@@ -349,14 +354,8 @@
           "time": "2026-11-12T15:24:34Z",
           "state": "ok",
           "headline": "Video Scout: 25 public candidates; 5 top-five examples have usable channel baselines; research only, no upload"
-        },
-        {
-          "time": "2026-11-11T14:31:12Z",
-          "state": "ok",
-          "headline": "Video Scout: 25 public candidates; 5 top-five examples have usable channel baselines; research only, no upload"
         }
-      ],
-      "started": "2026-12-02T02:53:55Z"
+      ]
     }
   }
 }
