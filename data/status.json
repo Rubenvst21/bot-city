@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:26:27Z",
+  "updated": "2026-12-02T02:53:55Z",
   "bots": {
     "shorts": {
       "name": "Shorts Studio",
@@ -240,7 +240,7 @@
       "emoji": "🔭",
       "color": "#4bb7ff",
       "description": "Finds evidence-backed standout short-form videos using public YouTube data; produces research only, never purchases, generates or publishes videos.",
-      "state": "ok",
+      "state": "running",
       "last_run": "2026-11-30T19:26:27Z",
       "runs": 23,
       "run_url": "https://github.com/Rubenvst21/Bots/actions/runs/46495081146",
@@ -355,7 +355,8 @@
           "state": "ok",
           "headline": "Video Scout: 25 public candidates; 5 top-five examples have usable channel baselines; research only, no upload"
         }
-      ]
+      ],
+      "started": "2026-12-02T02:53:55Z"
     }
   }
 }
